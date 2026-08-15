@@ -1,0 +1,55 @@
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 24px;
+}
+
+.experience-meta {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.experience-period {
+  margin: 0 0 4px;
+  color: var(--text-secondary);
+}
+
+.experience-location {
+  margin: 0;
+}
+
+.experience-role {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.experience-at {
+  color: var(--amber);
+  font-weight: 500;
+}
+
+.experience-points {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.experience-points li {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 800px) {
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
